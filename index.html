@@ -405,7 +405,26 @@
     height: 42px;
   }
 }
-
+html, body, #app {
+  height: 100dvh;
+  margin: 0;
+  overflow: hidden;
+}
+#gameCanvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+}
+@media (orientation: landscape) {
+  #hud {
+    transform: scale(0.88);
+    transform-origin: top center;
+  }
+  #touch-controls {
+    bottom: 6px;
+  }
+}
     </style>
 </head>
 <body>
