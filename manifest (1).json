@@ -1,0 +1,11 @@
+{
+  "background_color": "#c01717",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "sarzamin-shadi",
+  "orientation": "any",
+  "scope": "/sarzamin-shadi/",
+  "short_name": "sarzamin-shadi",
+  "start_url": "/sarzamin-shadi/",
+  "theme_color": "#d31c1c"
+}
