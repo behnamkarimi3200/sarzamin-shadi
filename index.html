@@ -420,11 +420,16 @@ html, body, #app {
   #hud { transform: scale(0.86); transform-origin: top center; }
   #touch-controls { bottom: 6px; opacity: 1 !important; }
   .tbtn {
-    opacity: 0.42 !important;
-    background: rgba(255, 255, 255, 0.26) !important;
-    border-color: rgba(255, 255, 255, 0.65) !important;
+    opacity: 0.24 !important;
+    background: rgba(255, 255, 255, 0.12) !important;
+    border-color: rgba(255, 255, 255, 0.35) !important;
     box-shadow: none !important;
     color: #163a47 !important;
+  }
+  .tbtn.active,
+  .tbtn:active {
+    opacity: 0.72 !important;
+    background: rgba(255, 255, 255, 0.42) !important;
   }
   .tbtn-jump { width: 108px !important; height: 108px !important; }
   .tbtn-move, .tbtn-shoot, .tbtn-crouch { width: 84px !important; height: 84px !important; }
