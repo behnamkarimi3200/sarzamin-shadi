@@ -1984,7 +1984,27 @@ html, body, #app {
             renderLevelGrid();
             loadLevel(selectedLevel, false);
             last = performance.now();
-            window.requestAnimationFrame(loop);
+function fixCanvas() {
+  var c = document.querySelector('canvas');
+  if (!c) return;
+  var w = window.innerWidth;
+  var h = window.innerHeight;
+  var dpr = Math.min(window.devicePixelRatio || 1, 2);
+  c.style.width = w + 'px';
+  c.style.height = h + 'px';
+  c.width = Math.round(w * dpr);
+  c.height = Math.round(h * dpr);
+  if (typeof viewW !== 'undefined') viewW = w;
+  if (typeof viewH !== 'undefined') viewH = h;
+  if (typeof scale !== 'undefined' && typeof ROWS !== 'undefined' && typeof TILE !== 'undefined') {
+    scale = h / (ROWS * TILE);
+  }
+}
+fixCanvas();
+window.addEventListener('resize', fixCanvas);
+window.addEventListener('orientationchange', function () { setTimeout(fixCanvas, 150); });
+        
+          window.requestAnimationFrame(loop);
         })();
     </script>
 </body>
