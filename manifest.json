@@ -7,5 +7,12 @@
   "scope": "/sarzamin-shadi/",
   "short_name": "sarzamin-shadi",
   "start_url": "/sarzamin-shadi/",
-  "theme_color": "#d31c1c"
+  "theme_color": "#d31c1c",
+  "icons": [
+    {
+      "src": "./launchericon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
 }
